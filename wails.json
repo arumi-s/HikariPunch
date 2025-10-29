@@ -1,0 +1,16 @@
+{
+	"$schema": "https://wails.io/schemas/config.v2.json",
+	"name": "HikariPunch",
+	"outputfilename": "HikariPunch",
+	"frontend:install": "pnpm install",
+	"frontend:build": "pnpm run build",
+	"frontend:dev:watcher": "pnpm run dev",
+	"frontend:dev:serverUrl": "auto",
+	"info": {
+		"productVersion": "1.0.0"
+	},
+	"author": {
+		"name": "Arumi Sakura",
+		"email": "26451498+arumi-s@users.noreply.github.com"
+	}
+}

@@ -1,0 +1,12 @@
+# Package Managers
+/node_modules/
+/.pnpm-store/
+
+# Build
+/dist/
+
+# Miscellaneous
+/static/
+
+# Wails
+/wailsjs/
